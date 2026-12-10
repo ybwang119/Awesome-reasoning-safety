@@ -222,6 +222,7 @@ If you like this project, don’t forget to **⭐️ star** it — it helps more
 
 |Title|Venue|Date|topic|Code|
 |:--------:|:--------:|:--------:|:--------:|:--------:|
+|[Reasoned Safety Alignment: Ensuring Jailbreak Defense via Answer-Then-Check](https://arxiv.org/abs/2509.11629)|ICLR 2026|09/14, 2025|Jailbreak defense & safety alignment|[project](https://resa-bytedance.github.io/)|
 |[IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement](https://arxiv.org/abs/2508.20151)|arxiv|08/27, 2025|guardrail model|-|
 |[Pragmatic Inference Chain (PIC) Improving LLMs' Reasoning of Authentic Implicit Toxic Language](https://arxiv.org/abs/2503.01539)|arxiv|08/21, 2025|toxicity detection with CoT|-|
 |[Turning Logic Against Itself : Probing Model Defenses Through Contrastive Questions](https://arxiv.org/abs/2501.01872)|arxiv|08/08, 2025|Jailbreak defense|[Github](https://github.com/UKPLab/arxiv2025-poate-attack)|
